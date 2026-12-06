@@ -1,9 +1,9 @@
 SG Factory — irreplaceable asset backup
-synced: 2026-11-29T04:17Z
+synced: 2026-12-06T04:17Z
 source VPS: /home/claude/sleeping-goddesses-factory/reels_engine/assets/images + /home/claude/sleeping-goddesses-factory/data/assets
 included: authored/ project/ covers/ + data_author/ data_author_retired/ data_covers/
 NOTE: music/, auto/ and incoming/ are NOT backed up (re-downloadable / regenerable).
-NOTE: data/assets/broll/ is NOT backed up here — 1.6G of video.
+NOTE: data/assets/broll/ is NOT backed up here — 1.9G of video.
       Its inventory lives in BROLL_INVENTORY.txt / BROLL_SHA256.txt, so loss is detectable;
       the clips themselves exist on the VPS and on the author's Mac, and nowhere else.
 
@@ -116,3 +116,4 @@ data/author_retired/alex_sapphic_closing.jpg
 data/author_retired/alex_vienna_sphinx.jpg
 data/covers/legend.jpg
 data/covers/the-lions-of-al-rassan.jpg
+data/covers/the-tiger-s-daughter.jpg
