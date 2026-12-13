@@ -1,9 +1,9 @@
 SG Factory — irreplaceable asset backup
-synced: 2026-12-06T04:17Z
+synced: 2026-12-13T04:17Z
 source VPS: /home/claude/sleeping-goddesses-factory/reels_engine/assets/images + /home/claude/sleeping-goddesses-factory/data/assets
 included: authored/ project/ covers/ + data_author/ data_author_retired/ data_covers/
 NOTE: music/, auto/ and incoming/ are NOT backed up (re-downloadable / regenerable).
-NOTE: data/assets/broll/ is NOT backed up here — 1.9G of video.
+NOTE: data/assets/broll/ is NOT backed up here — 2.1G of video.
       Its inventory lives in BROLL_INVENTORY.txt / BROLL_SHA256.txt, so loss is detectable;
       the clips themselves exist on the VPS and on the author's Mac, and nowhere else.
 
@@ -85,11 +85,15 @@ authored/tiamat.png
 project/Beatrice_Card_1_Hero.png
 project/Beatrice_Card_3_Cupbearer.png
 project/brand_Book1_cover.jpg
+project/brand_series_four.png
+project/brand_series_three.png
 project/brand_series_three_straight.png
+project/brand_series_three_ИСХОДНИК_с_белым_фоном.png
 project/face_Cornaro_1_Hero.png
 project/face_Emile_PRIMARY.png
 project/face_Liana_PRIMARY.png
 project/face_Mark_PRIMARY.png
+project/world_map_closing_bg.png
 project/world_map_Jeweled_Sea.png
 project/world_Ragusa_morning_window.png
 data/author/alex_brass_teapot.jpg
