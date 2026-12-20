@@ -1,5 +1,5 @@
 SG Factory — irreplaceable asset backup
-synced: 2026-12-13T04:17Z
+synced: 2026-12-20T04:17Z
 source VPS: /home/claude/sleeping-goddesses-factory/reels_engine/assets/images + /home/claude/sleeping-goddesses-factory/data/assets
 included: authored/ project/ covers/ + data_author/ data_author_retired/ data_covers/
 NOTE: music/, auto/ and incoming/ are NOT backed up (re-downloadable / regenerable).
