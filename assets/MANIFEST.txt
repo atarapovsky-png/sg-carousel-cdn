@@ -1,5 +1,5 @@
 SG Factory — irreplaceable asset backup
-synced: 2026-12-20T04:17Z
+synced: 2026-12-27T04:17Z
 source VPS: /home/claude/sleeping-goddesses-factory/reels_engine/assets/images + /home/claude/sleeping-goddesses-factory/data/assets
 included: authored/ project/ covers/ + data_author/ data_author_retired/ data_covers/
 NOTE: music/, auto/ and incoming/ are NOT backed up (re-downloadable / regenerable).
@@ -16,9 +16,12 @@ authored/bonus_cupbearer_admiral.png
 authored/carrack.png
 authored/cornaro_red.png
 authored/cover_book2.jpg
+authored/cover_book2.jpg.bak_covers20261224_163819
 authored/cover_book3.jpg
 authored/cover_book3.jpg.bak_20260620
+authored/cover_book3.jpg.bak_covers20261224_163819
 authored/cover_book4.jpg
+authored/cover_book4.jpg.bak_covers20261224_163819
 authored/cover_book4.jpg.bak_old
 authored/diadema.png
 authored/dike.png
@@ -79,22 +82,30 @@ authored/scene_wine.png
 authored/sebastian.png
 authored/selene.png
 authored/series.png
+authored/series.png.bak_covers20261224_163819
 authored/series.png.bak_old_book1cover
 authored/three_brothers.png
 authored/tiamat.png
 project/Beatrice_Card_1_Hero.png
 project/Beatrice_Card_3_Cupbearer.png
 project/brand_Book1_cover.jpg
+project/brand_Book1_cover.jpg.bak_covers20261224_163819
 project/brand_series_four.png
+project/brand_series_four.png.bak_covers20261224_163819
 project/brand_series_three.png
+project/brand_series_three.png.bak_covers20261224_163819
 project/brand_series_three_straight.png
+project/brand_series_three_straight.png.bak_covers20261224_163819
 project/brand_series_three_ИСХОДНИК_с_белым_фоном.png
+project/brand_series_three_ИСХОДНИК_с_белым_фоном.png.bak_covers20261224_163819
 project/face_Cornaro_1_Hero.png
 project/face_Emile_PRIMARY.png
 project/face_Liana_PRIMARY.png
 project/face_Mark_PRIMARY.png
 project/world_map_closing_bg.png
 project/world_map_Jeweled_Sea.png
+project/world_map_Verdana_Aurelia.png
+project/world_map_Verdana_closing_bg.png
 project/world_Ragusa_morning_window.png
 data/author/alex_brass_teapot.jpg
 data/author/alex_cathedral_portal.jpg
